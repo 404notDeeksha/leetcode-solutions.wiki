@@ -1,6 +1,8 @@
 ## 🧠 What is Dynamic Programming (DP)?
 
-Solve problems by **breaking into overlapping subproblems** and **reusing results** (memoization/tabulation).
+Solve problems by **breaking into overlapping subproblems** and **reusing results** (memoization/tabulation). It is a :
+- A problem-solving technique
+- Used to avoid recomputation
 
 ---
 
