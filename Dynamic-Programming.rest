@@ -1,0 +1,120 @@
+🧠 What bigger pattern is this?
+✅ Pattern name:
+
+1D Dynamic Programming (Fibonacci-type recurrence)
+
+🔑 Core idea:
+
+Current state depends on a fixed number of previous states
+
+In this problem:
+
+f(n)=f(n−1)+f(n−2)
+
+📦 How to recognize this pattern (this is the real skill)
+
+Whenever you see:
+
+🟡 1. “Number of ways to do something”
+ways to climb
+ways to reach
+ways to decode
+ways to form
+
+👉 🚨 Big hint: DP
+
+🟡 2. “You can take limited steps / choices”
+1 or 2 steps
+pick or skip
+include or exclude
+
+👉 Means: state transition exists
+
+🟡 3. “Answer depends on smaller subproblems”
+step n depends on n-1, n-2
+
+👉 That’s recurrence → DP
+
+🧠 So what should you actually study?
+
+If you want maximum return (not memorizing solutions), follow this order:
+
+🥇 1. Fibonacci / 1D DP (START HERE)
+
+This exact pattern.
+
+Problems:
+Climbing Stairs
+Min Cost Climbing Stairs
+House Robber
+Fibonacci
+What you learn:
+Recurrence thinking
+Space optimization
+Bottom-up vs top-down
+
+🥈 2. “Pick / Not Pick” DP
+Pattern:
+take it OR skip it
+Problems:
+Subset Sum
+Knapsack
+Partition Equal Subset
+
+🥉 3. Grid DP
+Pattern:
+dp[i][j] depends on top/left
+Problems:
+Unique Paths
+Minimum Path Sum
+
+🏅 4. String DP
+Problems:
+Longest Common Subsequence
+Edit Distance
+
+🔁 How THIS problem fits in all 3 terms you asked:
+Concept	Role here
+Recursion	Original idea (top-down thinking)
+Memoization	Optimization of recursion
+DP (tabulation)	Final efficient solution
+
+👉 So:
+
+Recursion = thinking tool
+Memo = optimization
+DP = final pattern
+🧠 Mental framework (VERY important)
+
+When you see a problem, ask:
+
+What is the state?
+→ n (step number)
+What are the choices?
+→ 1 step or 2 steps
+How does state change?
+→ n-1, n-2
+Write recurrence
+→ done
+⚡ One-line recognition trick
+
+If a problem says “number of ways” + “small choices” →
+👉 Try Fibonacci-style DP FIRST
+
+💡 Why your brain resisted earlier
+
+You tried:
+
+“This is combinations”
+
+But DP problems often look like math problems but are actually process problems.
+
+🚀 If you want to get really good
+
+Don’t just solve this once.
+
+Do this sequence:
+
+Climbing Stairs
+Min Cost Climbing Stairs
+House Robber
