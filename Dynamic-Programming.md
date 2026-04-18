@@ -1,10 +1,10 @@
-##🧠 What is Dynamic Programming (DP)?
+## 🧠 What is Dynamic Programming (DP)?
 
 Solve problems by **breaking into overlapping subproblems** and **reusing results** (memoization/tabulation).
 
 ---
 
-##🎯 What’s expected from you
+## 🎯 What’s expected from you
 
 * Define **state** (`dp[i]`, `dp[i][j]`)
 * Identify **choices**
@@ -15,7 +15,7 @@ Solve problems by **breaking into overlapping subproblems** and **reusing result
 
 ---
 
-##🧰 Must-know basics
+## 🧰 Must-know basics
 
 * Recursion
 * Arrays / 2D arrays
@@ -24,7 +24,7 @@ Solve problems by **breaking into overlapping subproblems** and **reusing result
 
 ---
 
-##🧠 How to approach
+## 🧠 How to approach
 
 1. State kya hai?
 2. Choices kya hai?
@@ -34,9 +34,9 @@ Solve problems by **breaking into overlapping subproblems** and **reusing result
 
 ---
 
-##📦 Core DP Patterns + Problems
+## 📦 Core DP Patterns + Problems
 
-###1. **1D DP (Fibonacci-type)**
+### 1. **1D DP (Fibonacci-type)**
 
 f(n)=f(n-1)+f(n-2)
 
@@ -46,7 +46,7 @@ f(n)=f(n-1)+f(n-2)
 
 ---
 
-###2. **Pick / Not Pick (0/1 Knapsack)**
+### 2. **Pick / Not Pick (0/1 Knapsack)**
 
 * Partition Equal Subset Sum
 * Target Sum
@@ -54,7 +54,7 @@ f(n)=f(n-1)+f(n-2)
 
 ---
 
-###3. **Grid DP (2D paths)**
+### 3. **Grid DP (2D paths)**
 
 * Unique Paths
 * Minimum Path Sum
@@ -62,7 +62,7 @@ f(n)=f(n-1)+f(n-2)
 
 ---
 
-###4. **String DP**
+### 4. **String DP**
 
 * Longest Common Subsequence
 * Edit Distance
@@ -70,7 +70,7 @@ f(n)=f(n-1)+f(n-2)
 
 ---
 
-##⚡ Memory hook
+## ⚡ Memory hook
 
 * “Ways?” → Fibonacci DP
 * “Take/skip?” → Knapsack
