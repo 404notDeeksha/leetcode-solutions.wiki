@@ -165,3 +165,54 @@ Look for these signals:
 **“Whenever you see duplicate cancellation or a missing element in a range, think XOR first.”**
 
 ---
+
+## ⚡ XOR with Two Numbers
+
+---
+
+### 📌 Core Idea
+
+👉 `a ^ b` = **difference mask**
+→ Bits are `1` where **a and b differ**
+
+---
+
+### 🔍 Example
+
+```text
+1 ^ 2 → 01 ^ 10 = 11 → 3
+```
+
+---
+
+### 🧠 Key Properties
+
+* `a ^ a = 0` (cancels)
+* `a ^ 0 = a`
+* Order doesn’t matter
+
+---
+
+### 💡 Important Insight
+
+👉 XOR is **NOT sum or subtraction**
+👉 It only shows **bit differences**
+
+---
+
+### 🎯 When 2 Numbers Are Involved
+
+* `a ^ b` gives combined info (not individual values)
+* Used to:
+
+  * Find 2 unique numbers
+  * Split into groups using a differing bit
+
+---
+
+### 🔥 One-line Memory
+
+👉 **“XOR tells where two numbers differ in binary.”**
+
+---
+
